@@ -1,0 +1,5 @@
+event_name,event_desc,page_id,module_name,platform,is_active,priority
+search_exposure,搜索曝光,search,top_area,ios,1,10
+search_click,搜索点击,search,top_area,ios,1,10
+detail_exposure,详情曝光,detail,bottom_area,android,1,20
+detail_click,详情点击,detail,bottom_area,android,1,20

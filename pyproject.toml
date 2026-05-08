@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracking-langgraph-demo"
+version = "0.1.0"
+description = "LangGraph workflow for generating tracking files from historical schema."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=0.2.35",
+  "pandas>=2.2.2",
+  "openpyxl>=3.1.5",
+  "pydantic>=2.8.2",
+  "openai>=1.51.0",
+  "python-dotenv>=1.0.1",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
